@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="./script.js">defer</script>
+</head>
+<body>
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-6 text-center">
+                <h2 class="mb-4">Busca de CEP</h2>
+                
+                <div class="input-group">
+                    <input type="text" id="campoBusca" class="form-control" placeholder="Digite o CEP...">
+                    <button class="btn-danger" type="button" id="btnBuscar">Buscar</button>
+                </div>
+
+                <div id="resultado" class="card shadow d-none">
+                    <div class="card-body">
+                        <p class="mb-1"><strong>Longradouro:</strong> <span id="cepLon"></span></p>
+                        <p class="mb-1"><strong>Bairro:</strong> <span id="cepBairro"></span></p>
+                        <p class="mb-1"><strong>Cidade:</strong> <span id="cepCidade"></span></p>
+                        <p class="mb-1"><strong>Estado:</strong> <span id="cepEstado"></span></p>
+                    </div>
+                </div>
+
+                <div id="msgErro" class="alert alert-warning mt-3 d-none">
+                    CEP não encontrado. Tente novamente!
+                </div>
+            </div>
+        </div>
+    </div>
+    
+</body>
+</html>

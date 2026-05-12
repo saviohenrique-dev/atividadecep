@@ -1,0 +1,32 @@
+body {font-family: Arial, sans-serif;
+    background-color: aliceblue;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;}
+
+.container{
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    height: 600px;
+}
+
+.mb-4{
+    font-size: 40px;
+}
+
+.form-control{
+    width: 400px;
+    height: 35px;
+    font-size: 15px;
+}
+
+.btn-danger{
+    height: 40px;
+    width: 80px;
+
+}
+
+.mb-1{
+    font-size: 20px;
+}
